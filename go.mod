@@ -8,7 +8,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
 	github.com/invopop/jsonschema v0.14.0
-	github.com/ttab/newsdoc v1.1.0
+	github.com/ttab/newsdoc v1.1.1
 	github.com/urfave/cli/v3 v3.15.2
 	golang.org/x/net v0.65.0
 )
