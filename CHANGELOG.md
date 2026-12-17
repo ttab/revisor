@@ -4,6 +4,13 @@ All notable changes to this project after v1.0.0 are documented here. The
 entries below are derived from release tags; see the linked PRs for full
 detail.
 
+## [v1.0.4] - Unreleased
+
+Changes:
+
+- Dependency upgrades: gobwas/glob to v1.1.0, urfave/cli to v3.15.2 and
+  golang.org/x/net to v0.65.0.
+
 ## [v1.0.3] - 2026-09-05
 
 **Breaking (toolchain):** the `go` directive is now 1.26.5, up from 1.25.7, so
