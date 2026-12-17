@@ -19,7 +19,7 @@ jobs:
       - name: golangci-lint
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.13.2
+          version: v2.16
           args: --timeout=4m
       - name: golangci-lint (wasm)
         uses: golangci/golangci-lint-action@v9
@@ -27,5 +27,5 @@ jobs:
           GOOS: js
           GOARCH: wasm
         with:
-          version: v2.13.2
+          version: v2.16
           args: --timeout=4m ./cmd/wasm/...
